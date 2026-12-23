@@ -7,16 +7,16 @@ start: "2026-12-31"
 days: 3
 budget: 0
 createdAt: "2026-12-23T08:00:19.957Z"
-updatedAt: "2026-12-23T08:35:01.000Z"
+updatedAt: "2026-12-23T08:37:15.000Z"
 ---
 
 ## 行程
 
 ### Day 1
 
-- {"id":"xmy0dep18a40","title":"出發","time":"18:40","cat":"other","place":"高雄市小港區"}
-- {"id":"xmy0drv3h10m","type":"transit","note":"開車，走南迴臺9線（Google 估 2.5～3.5 小時，抓 3 小時 10 分）","stayMinutes":190}
-- {"id":"xmy0dhbpark1","title":"臺東跨年晚會","time":"21:50","cat":"sight","place":"臺東海濱公園","note":"21:50 開到附近；周邊臨海路、四維路、馬亨亨大道交管、車位少，停車走過去抓 20～40 分，約 22:10～22:30 進場"}
+- {"id":"xmy0dep18a40","title":"出發","time":"16:30","cat":"other","place":"高雄市小港區"}
+- {"id":"xmy0drv3h10m","type":"transit","note":"開車，走南迴臺9線（Google 估 2 小時 30 分～3 小時 50 分，抓 3 小時 10 分）","stayMinutes":190}
+- {"id":"xmy0dhbpark1","title":"臺東跨年晚會","time":"19:40","cat":"sight","place":"臺東海濱公園","note":"19:40 開到附近；周邊臨海路、四維路、馬亨亨大道交管、車位少，停車走過去抓 20～40 分，約 20:00～20:20 進場"}
 
 ### Day 2
 
