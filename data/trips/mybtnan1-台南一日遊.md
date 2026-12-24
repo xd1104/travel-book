@@ -7,7 +7,7 @@ start: "2026-12-25"
 days: 1
 budget: 0
 createdAt: "2026-12-24T17:04:14.757Z"
-updatedAt: "2026-12-24T17:04:14.757Z"
+updatedAt: "2026-12-24T23:53:42.080Z"
 ---
 
 ## 行程
@@ -22,6 +22,7 @@ updatedAt: "2026-12-24T17:04:14.757Z"
 
 ## 花費
 
+- {"id":"xmy27wn19jw4f","amount":25,"cat":"food","desc":"飯糰","day":1}
 
 ## 打包
 
