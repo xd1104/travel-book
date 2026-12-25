@@ -7,7 +7,7 @@ start: "2026-12-25"
 days: 1
 budget: 0
 createdAt: "2026-12-24T17:04:14.757Z"
-updatedAt: "2026-12-25T01:11:07.611Z"
+updatedAt: "2026-12-25T01:11:13.552Z"
 ---
 
 ## 行程
@@ -24,6 +24,7 @@ updatedAt: "2026-12-25T01:11:07.611Z"
 
 - {"id":"xmy27wn19jw4f","amount":25,"cat":"food","desc":"飯糰","day":1}
 - {"id":"xmy2ao7kp78ga","amount":20,"cat":"food","desc":"置物櫃","day":1}
+- {"id":"xmy2aoc5nygq5","amount":747,"cat":"food","desc":"早午餐","day":1}
 
 ## 打包
 
