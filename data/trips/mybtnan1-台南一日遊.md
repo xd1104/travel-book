@@ -5,9 +5,9 @@ emoji: "🚢"
 theme: "sunset"
 start: "2026-12-25"
 days: 1
-budget: 0
+budget: 2000
 createdAt: "2026-12-24T17:04:14.757Z"
-updatedAt: "2026-12-25T05:08:45.012Z"
+updatedAt: "2026-12-25T05:09:17.263Z"
 ---
 
 ## 行程
