@@ -7,7 +7,7 @@ start: "2026-12-25"
 days: 1
 budget: 0
 createdAt: "2026-12-24T17:04:14.757Z"
-updatedAt: "2026-12-25T02:44:20.662Z"
+updatedAt: "2026-12-25T05:08:45.012Z"
 ---
 
 ## 行程
@@ -26,6 +26,7 @@ updatedAt: "2026-12-25T02:44:20.662Z"
 - {"id":"xmy2ao7kp78ga","amount":20,"cat":"food","desc":"置物櫃","day":1}
 - {"id":"xmy2aoc5nygq5","amount":747,"cat":"food","desc":"早午餐","day":1}
 - {"id":"xmy2e036zi5vf","amount":200,"cat":"ticket","desc":"軍艦門票","day":1}
+- {"id":"xmy2j5sncron0","amount":270,"cat":"food","desc":"奉口冰室","day":1}
 
 ## 打包
 
